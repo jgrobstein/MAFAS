@@ -1,0 +1,28 @@
+# Multi-Agent Financial Analysis System - Dependencies
+
+# LangChain and LangGraph
+langchain
+langchain-ollama
+langchain-community
+langgraph
+langchain-core
+
+# Local LLM Support
+langchain-ollama
+
+# Financial Data
+yfinance
+pandas
+numpy
+
+# Web Search and Scraping
+ddgs
+duckduckgo-search
+beautifulsoup4
+requests
+lxml
+
+# Utilities
+python-dotenv
+pydantic
+typing-extensions
